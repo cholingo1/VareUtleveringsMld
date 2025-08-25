@@ -13,8 +13,9 @@ document.getElementById("begge").onclick = kopierBegge;
 
 function leggTilBstNummer () {
 
-const bestillingsnummer = document.getElementById("bestillingsnummer").value;
-document.getElementById("bstNmbrUtskrift").innerText = bestillingsnummer;
+    const bestillingsnummer = document.getElementById("bestillingsnummer").value;
+    document.getElementById("bstNmbrUtskrift").innerText = bestillingsnummer;
+    document.getElementById("bestillingsnummer").value = "";
 
 }
 
