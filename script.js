@@ -23,6 +23,7 @@ function leggTilVare() {
     var input = document.getElementById("varer").value;
     produktListe.push(input)
     document.getElementById("liste").innerText = produktListe.join("\n");
+    document.getElementById("varer").value = "";
 
 }
 
