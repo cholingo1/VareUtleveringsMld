@@ -1,6 +1,4 @@
-
 var produktListe = [];
-
 
 document.getElementById("bstnmbr").onclick = leggTilBstNummer;
 document.getElementById("leggTil").onclick = leggTilVare;
@@ -8,29 +6,21 @@ document.getElementById("norsk").onclick = kopierNorsk;
 document.getElementById("engelsk").onclick = kopierEngelsk;
 document.getElementById("begge").onclick = kopierBegge;
 
-
-
-
 function leggTilBstNummer () {
-
     const bestillingsnummer = document.getElementById("bestillingsnummer").value;
     document.getElementById("bstNmbrUtskrift").innerText = bestillingsnummer;
     document.getElementById("bestillingsnummer").value = "";
-
 }
 
 function leggTilVare() {
-
     var input = document.getElementById("varer").value;
     produktListe.push(input)
     document.getElementById("liste").innerText = produktListe.join("\n");
     document.getElementById("varer").value = "";
-
 }
 
-
 function kopierNorsk() {
-    var bestillingsnummer = document.getElementById("bestillingsnummer").value;
+    var bestillingsnummer = document.getElementById("bstNmbrUtskrift").innerText;
     var varerTekst = produktListe.join("\n");
     var melding = `Hei. Dine varer,
 
@@ -45,11 +35,8 @@ IT Campus Gjøvik`;
     navigator.clipboard.writeText(melding)
 }
 
-
-
-
 function kopierEngelsk() {
-    var bestillingsnummer = document.getElementById("bestillingsnummer").value;
+    var bestillingsnummer = document.getElementById("bstNmbrUtskrift").innerText;
     var varerTekst = produktListe.join("\n");
     var melding = `Hello, your products,
 
@@ -64,9 +51,8 @@ IT Campus Gjøvik`;
     navigator.clipboard.writeText(melding)
 }
 
-
 function kopierBegge() {
-    var bestillingsnummer = document.getElementById("bestillingsnummer").value;
+    var bestillingsnummer = document.getElementById("bstNmbrUtskrift").innerText;
     var varerTekst = produktListe.join("\n");
     var melding = `Hei. Dine varer,
 
